@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0015-3sum) |
+| [0035-search-insert-position](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/KRISHNA-VAID-20/DSA/tree/master/1004-max-consecutive-ones-iii) |
