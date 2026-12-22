@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0367-valid-perfect-square](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/KRISHNA-VAID-20/DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
 | ------- |
