@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0075-sort-colors) |
+| [0344-reverse-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0567-permutation-in-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0344-reverse-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
