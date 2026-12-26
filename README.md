@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0075-sort-colors) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0049-group-anagrams) |
 | [0344-reverse-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0392-is-subsequence) |
@@ -90,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0049-group-anagrams) |
 | [0387-first-unique-character-in-a-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/KRISHNA-VAID-20/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
